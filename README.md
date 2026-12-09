@@ -6,7 +6,7 @@ Exploration et controle qualite automatises d'un jeu de donnees sous R.
 
 ```r
 # install.packages("remotes")
-remotes::install_github("VOTRE_PSEUDO_GITHUB/statexplore")
+remotes::install_github("hwabalygie-ops/statexplore")
 ```
 
 ## Exemple rapide
