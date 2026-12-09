@@ -16,7 +16,6 @@ library(statexplore)
 
 donnees <- donnees_exemple(n = 150, graine = 123)
 resultat <- explorer(donnees, variable_groupe = "groupe")
-resultatqualiterapport_anomalies
-resultat\$descriptif
-resultatdistributionnormalite
+print(resultat[["qualite"]][["rapport_anomalies"]])
+print(resultat[["descriptif"]])
 ```
