@@ -1,0 +1,23 @@
+Package: statexplore
+Title: Exploration et Controle Qualite des Donnees
+Version: 0.1.0
+Authors@R: 
+    person("Lygie", "Hwaba", , "lygie@exemple.com", role = c("aut", "cre"))
+Description: Automatise l'exploration initiale d'un jeu de donnees :
+    dimensions, nettoyage des noms, controle qualite, resumes descriptifs
+    et diagnostic des distributions.
+License: GPL (>= 3)
+Encoding: UTF-8
+Language: fr
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.0.0
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Depends: 
+    R (>= 4.0.0)
+Imports: 
+    e1071,
+    grDevices,
+    janitor,
+    stats,
