@@ -19,3 +19,11 @@ resultat <- explorer(donnees, variable_groupe = "groupe")
 print(resultat[["qualite"]][["rapport_anomalies"]])
 print(resultat[["descriptif"]])
 ```
+
+## Updating / Mise a jour
+
+```r
+remotes::install_github("hwabalygie-ops/statexplore", upgrade = "never")
+packageVersion("statexplore")
+verifier_mise_a_jour()
+```

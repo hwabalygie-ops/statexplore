@@ -1,6 +1,6 @@
 Package: statexplore
 Title: Exploration et Controle Qualite des Donnees
-Version: 0.1.0
+Version: 0.2.0
 Authors@R: 
     person("Lygie", "Hwaba", , "lygie@exemple.com", role = c("aut", "cre"))
 Description: Automatise l'exploration initiale d'un jeu de donnees :
@@ -17,6 +17,7 @@ Config/testthat/edition: 3
 Depends: 
     R (>= 4.0.0)
 Imports: 
+    utils,
     e1071,
     grDevices,
     janitor,
